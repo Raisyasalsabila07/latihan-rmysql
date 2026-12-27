@@ -7,7 +7,7 @@ library(RMySQL)
 #Membuat koneksi ke MySQL Server
 conn <- dbConnect(RMySQL::MySQL(),
                   user = "root",
-                  password = "24Raisya07",
+                  password = "",
                   host = "localhost",
                   port = 3306)
 #Membuat database baru
